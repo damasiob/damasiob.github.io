@@ -74,6 +74,20 @@ Concluded
 ---
 
 <ol reversed>
+<li><b>Carolina Nascimento</b>, The H-index and Alternative Bibliometric Indicators: Consistencies, Inconsistencies, and Predictive Power for Academic Success. <i>M.Sc. in Statistics and Information Management, NOVA IMS, 2026 </i></li>
+
+<li><b>Afonso Cruz e Cunha</b>, Does public procurement research conform to the classical bibliometric laws? <i>M.Sc. in Information Management, NOVA IMS, 2026 </i></li>
+
+<li><b>Rafael Rodrigues</b>, The impact of soccer club rivalries on performance: an empirical analysis of the Big 5 European Leagues. <i>M.Sc. in Information Management, NOVA IMS, 2026 </i></li>
+
+<li><b>Maria Fialho</b>, Competitive dynamics as predictors of performance. <i>M.Sc. in Data Science and Advanced Analytics, NOVA IMS, 2026 </i></li>
+
+<li><b>Diogo Barbosa</b>, Predicting Football Match Outcomes and Final League Standings: Evidence from Europe's Top Seven Leagues. <i>M.Sc. in Information Management, NOVA IMS, 2026 </i></li>
+
+<li><b>Vasco Martinho</b>, Wonder(ing)Kids: Searching for Signal in Football Transfer Uncertainty. <i>M.Sc. in Information Management, NOVA IMS, 2026 </i></li>
+
+<li><b>Bráulio Damba</b>, Statistical Learning Approaches to Wage Determination: Generalization, Model Selection and Inference in Low-Dimensional Labor Data. <i>M.Sc. in Data Science and Advanced Analytics, NOVA IMS, 2026 </i></li>
+
 <li><b>Carolina Shaul</b>, Absenteeism under strain: A multilevel assessment of the predictors of absenteeism in public registry services. <i>M.Sc. in Information Management, NOVA IMS, 2026 </i></li>
 
 <li><b>Marco Salzer</b>, Feature-Combination States for Short-Horizon Prediction in Cryptocurrency Market Microstructure. <i>M.Sc. in Information Management, NOVA IMS, 2026 </i></li>
