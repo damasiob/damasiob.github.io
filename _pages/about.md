@@ -22,6 +22,8 @@ Recent Publications
 ======
 
 * Damásio, B., Costa, C. M., Vezzulli, A., Damásio, M., & Mendonça, S. (2026). What do we know about innovation in water governance? Current Opinion in Environmental Sustainability, 83, 101701. [https://doi.org/10.1016/j.cosust.2026.101701](https://doi.org/10.1016/j.cosust.2026.101701)
+* Damásio, B., & Mendonça, S. (2026). Telecommunications policy: Growth, globalisation, and geoeconomics from 1977 to 2025. Telecommunications Policy, 50(10), 103332. [https://doi.org/10.1016/j.telpol.2026.103332](https://doi.org/10.1016/j.telpol.2026.103332)
+* Sturm, N. F., Candia, C., Damásio, B., & Pinheiro, F. L. (2026). The latent structure of diversification from relatedness and network embeddings. PLOS ONE, 21(10), e0344958. [https://doi.org/10.1371/journal.pone.0344958](https://doi.org/10.1371/journal.pone.0344958)
 * Santos, M., Iorio, C., & Damásio, B. (2026). Asymmetric volatility transmission in cryptocurrency markets: The role of market capitalization and exogenous shocks. Economic Modelling, 163, 107743. [https://doi.org/10.1016/j.econmod.2026.107743](https://doi.org/10.1016/j.econmod.2026.107743)
 * Reyna, A., & Damásio, B. (2026). An enhanced Multivariate Markov Chain method for modelling cross-market influences on cryptocurrencies. Decision Analytics Journal, 20, 100739. [https://doi.org/10.1016/j.dajour.2026.100739](https://doi.org/10.1016/j.dajour.2026.100739)
 * Tasev, N., & Damásio, B. (2026). Reframing SME financing constraints: An integrative framework for measuring capital access heterogeneity in Europe. Heliyon, 12(13), e45271. [https://doi.org/10.1016/j.heliyon.2026.e45271](https://doi.org/10.1016/j.heliyon.2026.e45271)
